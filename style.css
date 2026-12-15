@@ -1,0 +1,45 @@
+
+* {
+  box-sizing: border-box;
+}
+
+span{
+  position: absolute;
+  top: 50%;
+  left: 0;
+  width: 100%;
+  text-align: center;
+}
+
+.header, .nav, .section, .article, .aside, .footer {
+  border: 1px solid black;
+  height: 150px;
+  position: relative;
+}
+
+.main {
+  position: relative;
+  height: 300px;
+}
+
+.section, .article {
+  width: 75%;
+  position: absolute;
+  left: 0;
+}
+
+.section {
+  top: 0;
+}
+
+.article {
+  bottom: 0;
+}
+
+.aside {
+  width: 25%;
+  position: absolute;
+  right: 0;
+  top: 0;
+  height: 300px;
+}
